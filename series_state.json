@@ -1,24 +1,26 @@
 {
-  "active_series_number": 1,
-  "total_series_created": 1,
-  "series_title": "గోదావరి సంధ్యలు (Godavari Sandhyalu)",
+  "active_series_number": 2,
+  "total_series_created": 2,
+  "series_title": "పాపికొండల ప్రతిధ్వనులు (Papikondala Pratidhwanulu)",
   "state": "Andhra Pradesh",
-  "city": "Rajahmundry",
+  "city": "Narayanavanam",
   "characters": [
     {
-      "name_en": "Aadi Narayana",
-      "name_te": "ఆది నారాయణ",
+      "name_en": "Kasi",
+      "name_te": "కాశి",
       "gender": "Male",
-      "role": "Archivist and late-night listener"
+      "role": "Lead male protagonist"
     },
     {
-      "name_en": "Aamani",
-      "name_te": "ఆమని",
+      "name_en": "Chandralata",
+      "name_te": "చంద్రలత",
       "gender": "Female",
-      "role": "Painter returning to her ancestral home"
+      "role": "Lead female protagonist"
     }
   ],
-  "next_chapter": 15,
-  "completed_series": [],
-  "plot_memory": "రహస్య గదిలో దీపం ఆరిపోయి చీకటి అలుముకోగా, మెట్లెక్కి వస్తున్న నాగేంద్రం మనుషుల అలికిడి నడుమ సత్యం చేతిలోని తుపాకీ పేలుతుంది; ఆ అల్లకల్లోలంలో ఆది, ఆమనులు దస్తావేజులను కాపాడుకుంటూ ప్రాణాలతో బయటపడి మేడపై చివరి పోరాటానికి సిద్ధపడతారు."
+  "next_chapter": 1,
+  "completed_series": [
+    "గోదావరి సంధ్యలు (Godavari Sandhyalu)"
+  ],
+  "plot_memory": "Series 2 begins in Narayanavanam, Andhra Pradesh with కాశి and చంద్రలత."
 }
