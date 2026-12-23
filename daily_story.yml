@@ -1,0 +1,40 @@
+name: Daily Story Generator
+
+on:
+  schedule:
+    - cron: "30 1,4,7 * * *" # 07:00, 10:00, 13:00 IST
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Test only (do not publish)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+jobs:
+  generate-chapter:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate new story chapter
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: python generate_chapter.py
+
+      - name: Commit and push updated story
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add stories.json series_state.json
+          git diff --staged --quiet || git commit -m "Publish next story chapter"
+          git push
